@@ -1,0 +1,55 @@
+
+ANALISIS DEL TURTLEBOT3 BURGER
+
+Radio de rueda: 0.033 m
+Separacion entre ruedas: 0.16 m
+
+TRANSFORMACION HOMOGENEA DEL LIDAR:
+[[ 1.     0.     0.    -0.032]
+ [ 0.     1.     0.     0.   ]
+ [ 0.     0.     1.     0.172]
+ [ 0.     0.     0.     1.   ]]
+
+RESTRICCION NO HOLONOMA:
+-x_dot*sin(theta) + y_dot*cos(theta) = 0
+
+VECTOR DE ESTADO:
+x = [x, y, theta]
+
+VECTOR DE ENTRADA:
+u = [v, omega]
+
+Numero de estados: 3
+Numero de entradas: 2
+
+EQUILIBRIOS:
+Cualquier pose con v = 0 y omega = 0
+
+EQUILIBRIO SELECCIONADO:
+x = 0.0
+y = 0.0
+theta = 0.0
+v = 0.0
+omega = 0.0
+
+MATRIZ A:
+[[ 0.  0. -0.]
+ [ 0.  0.  0.]
+ [ 0.  0.  0.]]
+
+MATRIZ B:
+[[1. 0.]
+ [0. 0.]
+ [0. 1.]]
+
+MATRIZ DE CONTROLABILIDAD:
+[[1. 0. 0. 0. 0. 0.]
+ [0. 0. 0. 0. 0. 0.]
+ [0. 1. 0. 0. 0. 0.]]
+
+AUTOVALORES:
+[0. 0. 0.]
+
+Rango de controlabilidad: 2
+
+El linealizado en reposo no es completamente controlable.
