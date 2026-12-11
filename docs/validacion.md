@@ -39,7 +39,7 @@
 
 Los resultados presentan concordancia entre el modelo cinemático ideal y la odometría obtenida en Gazebo. Los ensayos de traslación y rotación presentan un error relativo aproximado del 0.25 %.
 
-Las diferencias pueden estar relacionadas con la discretización temporal y la aplicación de las consignas de velocidad. No se ha aislado experimentalmente la contribución de cada factor.
+Las diferencias pueden estar relacionadas con la discretización y la aplicación de velocidad.
 
 La validación se realizó mediante odometría simulada y no mediante una medición independiente de la pose del robot.
 
