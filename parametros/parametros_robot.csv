@@ -1,0 +1,13 @@
+simbolo,descripcion,valor,unidad,fuente
+r,Radio de rueda,0.033,m,URDF
+L,Separacion entre ruedas,0.160,m,URDF wheel joints
+b,Ancho de rueda,0.018,m,URDF
+mb,Masa del cuerpo base,0.82573504,kg,URDF
+mr,Masa de cada rueda,0.02849894,kg,URDF
+mc,Masa del apoyo posterior,0.005,kg,URDF
+ms,Masa del LiDAR,0.114,kg,URDF
+m,Masa total declarada,1.00173292,kg,Suma de masas
+Ibz,Inercia del cuerpo base,0.0020064271,kg*m^2,URDF
+xs,Posicion X del LiDAR,-0.032,m,URDF scan_joint
+ys,Posicion Y del LiDAR,0.0,m,URDF scan_joint
+zs,Posicion Z del LiDAR,0.172,m,URDF scan_joint
